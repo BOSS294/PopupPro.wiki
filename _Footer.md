@@ -13,9 +13,8 @@
 
 ### 💬 Connect with Us
 - **[Contact Us](./about-the-developer/contact-information.md)**
-- **Email**: [boss294@example.com](mailto:boss294@example.com)
-- **Twitter**: [@Boss294Dev](https://twitter.com/Boss294Dev)
-- **LinkedIn**: [BOSS294](https://linkedin.com/in/BOSS294)
+- **Email**: [mayankchawdhari@gmail.com](mailto:mayankchawdhari@gmail.com)
+- **LinkedIn**: [mayank-chawdhari](https://in.linkedin.com/in/mayank-chawdhari-5313122a5?original_referer=https%3A%2F%2Fwww.google.com%2F)
 
 ### ©️ 2024 BOSS294
 - **All rights reserved.**
